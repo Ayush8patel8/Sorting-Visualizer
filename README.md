@@ -1,2 +1,21 @@
-# Sorting-Visualizer
-• Created a dynamic web app to visualize sorting algorithms including Merge Sort, Quick Sort, and Bubble Sort. • Designed an intuitive and visually engaging interface to aid understanding of sorting algorithms. • Optimized JavaScript code for smoother animation performance.
+# SORTING TECHNIQUE VISUALIZER
+
+Simple visualizer for sorting algorithms.
+
+Files
+- `Sorting-Visualizer-master/art.css`
+- `Sorting-Visualizer-master/index.html`
+- `Sorting-Visualizer-master/style.js`
+
+How to run
+- Open `Sorting-Visualizer-master/index.html` in a browser (double-click).
+- Or serve the folder with a local HTTP server, for example:
+
+  ```powershell
+  cd "Sorting-Visualizer-master\Sorting-Visualizer-master"
+  python -m http.server 8000
+  ```
+
+Notes
+- The project files are currently inside the `Sorting-Visualizer-master` subfolder in the repository root. If you want them at the repo root, I can move them and commit that change.
+- I added a brief README and pushed it to `main`.
